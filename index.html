@@ -1,91 +1,339 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de-CH">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="Noah Gertsch">
-  <meta name="publisher" content="IT.Mazepin.ch">
-  <meta name="copyright" content="Mazepin.ch">
-  <meta name="description" content="IT Mazepin.ch TBZ Module">
-  <meta name="keywords"
-    content="Informatik, IT, Modul, Modul TBZ, TBZ">
-  <meta http-equiv="content-language" content="de">
-  <meta name="robots" content="index, follow">
-  <title>IT-Mazepin.ch</title>
-  <link rel="stylesheet" href="index.css">
-  <link rel="icon" type="image/x-icon" href="/favicon.png">
+  <meta name="description" content="Archiv der Dokumentationen und Arbeiten aus TBZ-Modulen, ÜK, ABU und Wirtschaft.">
+  <meta name="color-scheme" content="light dark">
+  <title>IT.Mazepin.ch</title>
+  <link rel="stylesheet" href="/index.css">
+  <link rel="icon" type="image/png" href="/favicon.png">
 </head>
 <body>
   <header>
-    <h1>Wilkommen auf IT.Mazepin.ch</h1>
-    <p>Hier werden alle Dokumentationen, Arbeiten und Unterlagen zu Modulen, ÜKs und sonstigen Themen abgelegt.</p>
+    <h1>IT.Mazepin.ch</h1>
+    <p>Meine Dokumentationen und Arbeiten aus der Informatiklehre.</p>
   </header>
 
-  <h3>TBZ Module</h3>
+  <div class="bar">
+    <search hidden>
+      <input type="search" id="q" aria-label="Archiv durchsuchen" placeholder="Suchen, z. B. Laravel oder 122" autocomplete="off" spellcheck="false">
+    </search>
+    <nav aria-label="Bereiche">
+      <a href="#module">Module</a>
+      <a href="#uek">ÜK</a>
+      <a href="#abu">ABU</a>
+      <a href="#wirtschaft">Wirtschaft</a>
+    </nav>
+  </div>
 
-  <nav>
-    <ul>
-      <li><a href="/Modul/100/index.html">Modul 100</a></li>
-      <li><a href="/Modul/104/index.html">Modul 104</a></li>
-      <li><a href="/Modul/114/index.html">Modul 114</a></li>
-      <li><a href="/Modul/117/index.html">Modul 117</a></li>
-      <li><a href="/Modul/122/index.html">Modul 122</a></li>
-      <li><a href="/Modul/123/index.html">Modul 123</a></li>
-      <li><a href="/Modul/126/index.html">Modul 126</a></li>
-      <li><a href="/Modul/129/index.html">Modul 129</a></li>
-      <li><a href="/Modul/133/index.html">Modul 133</a></li>
-      <li><a href="/Modul/141/index.html">Modul 141</a></li>
-      <li><a href="/Modul/143/index.html">Modul 143</a></li>
-      <li><a href="/Modul/145/index.html">Modul 145</a></li>
-      <li><a href="/Modul/146/index.html">Modul 146</a></li>
-      <li><a href="/Modul/157/index.html">Modul 157</a></li>
-      <li><a href="/Modul/182/index.html">Modul 182</a></li>
-      <li><a href="/Modul/214/index.html">Modul 214</a></li>
-      <li><a href="/Modul/239/index.html">Modul 239</a></li>
-      <li><a href="/Modul/306/index.html">Modul 306</a></li>
-      <li><a href="/Modul/403/index.html">Modul 403</a></li>
-      <li><a href="/Modul/404/index.html">Modul 404</a></li>
-      <li><a href="/Modul/431/index.html">Modul 431</a></li>
-      <li><a href="/Modul/437/index.html">Modul 437</a></li>
-    </ul>
-  </nav>
+  <main>
+    <p id="status" role="status"></p>
 
-  <h3>ÜK Module</h3>
-
-  <nav>
-    <ul>
-      <li><a href="/ÜK/ük101/index.html">Ük 101</a></li>
-      <li><a href="/ÜK/ük105/index.html">Ük 105</a></li>
-      <li><a href="/ÜK/ük127/index.html">Ük 127</a></li>
-      <li><a href="/ÜK/ük130/index.html">Ük 130</a></li>
-      <li><a href="/ÜK/ük184/index.html">Ük 184</a></li>
-      <li><a href="/ÜK/ük305/index.html">Ük 305</a></li>
-
-    </ul>
-  </nav>
-
-    <h4>ABU:</h4>
-
-      <nav>
+    <section id="module">
+      <h2>Module</h2>
+      <article id="m100">
+        <h3><span>100</span> Daten charakterisieren, aufbereiten und auswerten</h3>
         <ul>
-          <li><a href="/ABU/Interview Transkription.pdf">Interview Marco Nuzzi (PDF)</a></li>
-          <li><a href="/ABU/Steckbrief_Nuzzi.pdf">Steckbrief Marco Nuzzi (PDF)</a></li>
-          <li><a href="/ABU/Arctic Border Gertsch-Müller.pdf">Arctic Borders (PDF)</a></li>
-          <li><a href="/ABU/Erebos 2 Lernjournal.pdf">Erebos Lernjournal (PDF)</a></li>
-          <li><a href="/ABU/Presi_Heiraten.pptx">Lohnt sich heiraten (pptx)</a></li>
-          <li><a href="/ABU/WBF_Presi.pptx">Presentation WBF (pptx)</a></li>
+          <li><a href="/Modul/100/Diagramme_Manipulation.pdf" target="_blank">Diagramme Manipulation</a> <small>PDF</small></li>
+          <li><a href="/Modul/100/PPP Diagramme.pptx" target="_blank">Präsentation Armee</a> <small>PPTX</small></li>
+          <li><a href="/Modul/100/Diagramm Normal.xlsx" target="_blank">Diagramm normal</a> <small>XLSX</small></li>
+          <li><a href="/Modul/100/Diagramm Manipulier.xlsx" target="_blank">Diagramm manipuliert</a> <small>XLSX</small></li>
         </ul>
-      </nav>
-
-
-      <h4>Wirtschaft</h4>
-      <nav>
+      </article>
+      <article id="m104">
+        <h3><span>104</span> Datenmodell implementieren</h3>
         <ul>
-          <li><a href="/WIR/Wirtschaft_Zusammenfassung.pdf">Wirtschaft Zusammenfassung (PDF)</a></li>
+          <li><a href="/Modul/104/zusammnefassungLB1.jpg" target="_blank">Zusammenfassung LB1</a> <small>JPG</small></li>
+          <li><a href="/Modul/104/Beziehungen_Spick.xls" target="_blank">Spick Beziehungen</a> <small>XLS</small></li>
         </ul>
-      </nav>
+      </article>
+      <article id="m114">
+        <h3><span>114</span> Codierungs-, Kompressions- und Verschlüsselungsverfahren einsetzen</h3>
+        <ul>
+          <li><a href="/Modul/114/QRStrichcode_Gertsch_Baumgartner.pdf" target="_blank">QR- und Strichcode</a> <small>PDF</small></li>
+        </ul>
+      </article>
+      <article id="m117">
+        <h3><span>117</span> Informatik- und Netzinfrastruktur für ein kleines Unternehmen realisieren</h3>
+        <ul>
+          <li><a href="/Modul/117/Fallstudie Muster GmbH.pdf" target="_blank">Fallstudie Muster GmbH</a> <small>PDF</small></li>
+          <li><a href="/Modul/117/Verkabelung.png" target="_blank">Verkabelung</a> <small>PNG</small></li>
+        </ul>
+      </article>
+      <article id="m122">
+        <h3><span>122</span> Abläufe mit Scripts/Makros automatisieren</h3>
+        <ul>
+          <li><a href="/Modul/122/While Loop.pptx" target="_blank">While Loop</a> <small>PPTX</small></li>
+          <li><a href="/Modul/122/README.md" target="_blank">Readme</a> <small>MD</small></li>
+          <li><a href="/Modul/122/bin/README.md" target="_blank">Readme Scripts</a> <small>MD</small></li>
+          <li><a href="/Modul/122/bin/Script1.sh" target="_blank">Script 1</a> <small>SH</small></li>
+          <li><a href="/Modul/122/bin/Script2.sh" target="_blank">Script 2</a> <small>SH</small></li>
+          <li><a href="/Modul/122/docs/README.md" target="_blank">Readme Doku</a> <small>MD</small></li>
+          <li><a href="/Modul/122/docs/Docu.md" target="_blank">Doku</a> <small>MD</small></li>
+          <li><a href="/Modul/122/docs/Lösungsdesign.md" target="_blank">Lösungsdesign</a> <small>MD</small></li>
+          <li><a href="/Modul/122/docs/ULM_Skript_1.drawio.png" target="_blank">UML Script 1</a> <small>PNG</small></li>
+          <li><a href="/Modul/122/etc/README.md" target="_blank">Readme Config</a> <small>MD</small></li>
+          <li><a href="/Modul/122/etc/conf1.conf" target="_blank">Config 1</a> <small>CONF</small></li>
+          <li><a href="/Modul/122/etc/conf2.conf" target="_blank">Config 2</a> <small>CONF</small></li>
+        </ul>
+      </article>
+      <article id="m123">
+        <h3><span>123</span> Serverdienste in Betrieb nehmen</h3>
+        <ul>
+          <li><a href="/Modul/123/DNS.pdf" target="_blank">DNS</a> <small>PDF</small></li>
+        </ul>
+      </article>
+      <article id="m126">
+        <h3><span>126</span> Peripheriegeräte im Netzwerkbetrieb einsetzen</h3>
+        <ul>
+          <li><a href="/Modul/126/M126 Docs.pdf" target="_blank">Doku</a> <small>PDF</small></li>
+        </ul>
+      </article>
+      <article id="m129">
+        <h3><span>129</span> LAN-Komponenten in Betrieb nehmen</h3>
+        <ul>
+          <li><a href="/Modul/129/IP_Range.JPG" target="_blank">IP Range</a> <small>JPG</small></li>
+          <li><a href="/Modul/129/Spick_LB1.JPG" target="_blank">Spick LB1</a> <small>JPG</small></li>
+        </ul>
+      </article>
+      <article id="m133">
+        <h3><span>133</span> Web-Applikation realisieren</h3>
+        <ul>
+          <li><a href="/Modul/133/How to Laravel.pdf" target="_blank">Laravel Doku</a> <small>PDF</small></li>
+          <li><a href="/Modul/133/Laravel.zip" target="_blank">Laravel Projekt</a> <small>ZIP, 47 MB</small></li>
+          <li><a href="/Modul/133/M133_LB1_Gertsch.zip" target="_blank">LB1</a> <small>ZIP</small></li>
+        </ul>
+      </article>
+      <article id="m141">
+        <h3><span>141</span> Datenbanksystem in Betrieb nehmen</h3>
+        <ul>
+          <li><a href="/Modul/141/LB2_Fragenkatalog.pdf" target="_blank">LB2 Fragenkatalog</a> <small>PDF</small></li>
+          <li><a href="/Modul/141/backpacker(1).sql" target="_blank">LB2 SQL-Code Backpacker</a> <small>SQL</small></li>
+        </ul>
+      </article>
+      <article id="m143">
+        <h3><span>143</span> Backup- und Restore-Systeme implementieren</h3>
+        <ul>
+          <li><a href="/Modul/143/M143_Doku_Noah_Gertsch_Fertig.pdf" target="_blank">Doku</a> <small>PDF</small></li>
+          <li><a href="/Modul/143/M143_LB_Projektarbeit_Noah.csv" target="_blank">Projektarbeit</a> <small>CSV</small></li>
+          <li><a href="/Modul/143/DatenSchutz.pdf" target="_blank">Datenschutz</a> <small>PDF</small></li>
+          <li><a href="/Modul/143/Übersicht Backup Medien und Geräte.pdf" target="_blank">Übersicht Backup-Medien und -Geräte</a> <small>PDF</small></li>
+          <li><a href="/Modul/143/Logfile_Cloud_Backup.log" target="_blank">Logfile Cloud Backup</a> <small>LOG</small></li>
+          <li><a href="/Modul/143/Logfile_Cloud_Restore.log" target="_blank">Logfile Cloud Restore</a> <small>LOG</small></li>
+        </ul>
+      </article>
+      <article id="m145">
+        <h3><span>145</span> Netzwerk betreiben und erweitern</h3>
+        <ul>
+          <li><a href="/Modul/145/WLAN_Projekt_Heuberger_Gertsch.pdf" target="_blank">LB1 WLAN-Projekt</a> <small>PDF</small></li>
+          <li><a href="/Modul/145/M145 Spick LB2.pdf" target="_blank">LB2 Spick</a> <small>PDF</small></li>
+        </ul>
+      </article>
+      <article id="m146">
+        <h3><span>146</span> Internetanbindung für ein Unternehmen realisieren</h3>
+        <ul>
+          <li><a href="/Modul/146/DMZ.pptx" target="_blank">DMZ</a> <small>PPTX</small></li>
+          <li><a href="/Modul/146/Dokumentation_Cisco_Packet_Tracer.docx" target="_blank">Dokumentation Cisco Packet Tracer</a> <small>DOCX</small></li>
+          <li><a href="/Modul/146/Port.pptx" target="_blank">Port</a> <small>PPTX, 6 MB</small></li>
+          <li><a href="/Modul/146/MTBF-MTTR.pptx" target="_blank">MTBF und MTTR, Präsentation</a> <small>PPTX</small></li>
+          <li><a href="/Modul/146/MTBF - MTTR 1.pdf" target="_blank">MTBF und MTTR</a> <small>PDF</small></li>
+        </ul>
+      </article>
+      <article id="m157">
+        <h3><span>157</span> IT-System-Einführung planen und durchführen</h3>
+        <ul>
+          <li><a href="/Modul/157/Main_Programm.ino" target="_blank">Hauptprogramm Arduino</a> <small>INO</small></li>
+          <li><a href="/Modul/157/Gantt_chart_noah_til.xlsx" target="_blank">Gantt-Diagramm</a> <small>XLSX</small></li>
+        </ul>
+      </article>
+      <article id="m182">
+        <h3><span>182</span> Systemsicherheit implementieren</h3>
+        <ul>
+          <li><a href="/Modul/182/docker-compose-lamp.zip" target="_blank">LAMP-Stack Docker</a> <small>ZIP, 6 MB</small></li>
+          <li><a href="/Modul/182/spick_noah.pdf" target="_blank">LB1 Spick</a> <small>PDF</small></li>
+          <li><a href="/Modul/182/SQL Injection.pdf" target="_blank">LB2 Doku SQL Injection</a> <small>PDF</small></li>
+          <li><a href="/Modul/182/sqli.php" target="_blank">SQL Injection, Beispiel</a> <small>PHP</small></li>
+          <li><a href="/Modul/182/fix_sqli.php" target="_blank">SQL Injection, behoben</a> <small>PHP</small></li>
+        </ul>
+      </article>
+      <article id="m214">
+        <h3><span>214</span> Benutzer/innen im Umgang mit Informatikmitteln instruieren</h3>
+        <ul>
+          <li><a href="/Modul/214/Lerntagebuch.md" target="_blank">Lerntagebuch</a> <small>MD</small></li>
+          <li><a href="/Modul/214/Drehbuch.xlsx" target="_blank">LB1 Drehbuch</a> <small>XLSX</small></li>
+          <li><a href="/Modul/214/Schlaf und Lernen.pdf" target="_blank">LB1 Schlaf und Lernen</a> <small>PDF</small></li>
+          <li><a href="/Modul/214/DrehbuchLB2.xlsx" target="_blank">LB2 Drehbuch</a> <small>XLSX</small></li>
+          <li><a href="/Modul/214/LB2.pptx" target="_blank">LB2 Präsentation</a> <small>PPTX</small></li>
+          <li><a href="/Modul/214/LB2_Dokumentation_OneNote.pdf" target="_blank">LB2 Doku OneNote</a> <small>PDF</small></li>
+          <li><a href="/Modul/214/Einladung.pdf" target="_blank">LB3 Einladung</a> <small>PDF</small></li>
+          <li><a href="/Modul/214/Flyer LB3.pdf" target="_blank">LB3 Flyer</a> <small>PDF</small></li>
+          <li><a href="/Modul/214/Aviva_Planung.xlsx" target="_blank">LB3 Aviva-Planung</a> <small>XLSX</small></li>
+          <li><a href="/Modul/214/Alternativen zu Outlook.pptx" target="_blank">Alternativen zu Outlook</a> <small>PPTX, 8 MB</small></li>
+        </ul>
+      </article>
+      <article id="m239">
+        <h3><span>239</span> Internetserver in Betrieb nehmen</h3>
+        <ul>
+          <li><a href="/Modul/239/M239_Doku.docx" target="_blank">Doku</a> <small>DOCX</small></li>
+        </ul>
+      </article>
+      <article id="m306">
+        <h3><span>306</span> IT-Kleinprojekt abwickeln</h3>
+        <ul>
+          <li><a href="/Modul/306/Aufgabe2OG1.pdf" target="_blank">Aufgabe 2 OG1</a> <small>PDF</small></li>
+          <li><a href="/Modul/306/Aufgabe2OG2.pdf" target="_blank">Aufgabe 2 OG2</a> <small>PDF</small></li>
+          <li><a href="/Modul/306/aufgabe3a.png" target="_blank">Aufgabe 3a</a> <small>PNG</small></li>
+          <li><a href="/Modul/306/Fallstudie.pptx" target="_blank">Präsentation Fallstudie</a> <small>PPTX, 13 MB</small></li>
+        </ul>
+      </article>
+      <article id="m403">
+        <h3><span>403</span> Programmabläufe prozedural implementieren</h3>
+        <ul>
+          <li><a href="/Modul/403/i4.ps1" target="_blank">Aufgabe I4</a> <small>PS1</small></li>
+          <li><a href="/Modul/403/Schwarz.ps1" target="_blank">Aufgabe Schwarz</a> <small>PS1</small></li>
+          <li><a href="/Modul/403/Was ist ein Syntaxfehler.docx" target="_blank">Was ist ein Syntaxfehler?</a> <small>DOCX</small></li>
+        </ul>
+      </article>
+      <article id="m404">
+        <h3><span>404</span> Objektbasiert programmieren nach Vorgabe</h3>
+        <ul>
+          <li><a href="/Modul/404/P1 Noah.ps1" target="_blank">Aufgabe P1</a> <small>PS1</small></li>
+          <li><a href="/Modul/404/G2.ps1" target="_blank">Aufgabe G2</a> <small>PS1</small></li>
+          <li><a href="/Modul/404/O2P2.ps1" target="_blank">Aufgabe O2 P2</a> <small>PS1</small></li>
+        </ul>
+      </article>
+      <article id="m431">
+        <h3><span>431</span> Aufträge im IT-Umfeld selbstständig durchführen</h3>
+        <ul>
+          <li><a href="/Modul/431/Projekt Doku.pdf" target="_blank">Projektdoku</a> <small>PDF</small></li>
+          <li><a href="/Modul/431/Planen.xlsx" target="_blank">Planung</a> <small>XLSX</small></li>
+        </ul>
+      </article>
+      <article id="m437">
+        <h3><span>437</span> Im Support arbeiten</h3>
+        <ul>
+          <li><a href="/Modul/437/Projektantrag_Noah_Til.pdf" target="_blank">Projektantrag</a> <small>PDF</small></li>
+          <li><a href="/Modul/437/Präsentation.pptx" target="_blank">Präsentation</a> <small>PPTX</small></li>
+          <li><a href="/Modul/437/Organisation_Support.pdf" target="_blank">Organisation Support</a> <small>PDF</small></li>
+          <li><a href="/Modul/437/Ticketsystem.pdf" target="_blank">Ticketsystem</a> <small>PDF</small></li>
+          <li><a href="/Modul/437/Doku_Konfig_OsTicket.pdf" target="_blank">Doku osTicket</a> <small>PDF</small></li>
+          <li><a href="/Modul/437/Jobbeschreibung_Noah_Til.pdf" target="_blank">Jobbeschreibung</a> <small>PDF</small></li>
+          <li><a href="/Modul/437/Pflichtenhef.pdf" target="_blank">Pflichtenheft</a> <small>PDF</small></li>
+          <li><a href="/Modul/437/SLA.pdf" target="_blank">SLA</a> <small>PDF</small></li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="uek">
+      <h2>ÜK</h2>
+      <article id="uk101">
+        <h3><span>101</span> Webauftritt erstellen und veröffentlichen</h3>
+        <ul>
+          <li><a href="/ÜK/ük101/Modul 101.pdf" target="_blank">Doku</a> <small>PDF</small></li>
+        </ul>
+      </article>
+      <article id="uk105">
+        <h3><span>105</span> Datenbanken mit SQL bearbeiten</h3>
+        <ul>
+          <li><a href="/ÜK/ük105/Dokumentation ÜK 105 - Noah.pdf" target="_blank">Dokumentation</a> <small>PDF, 7 MB</small></li>
+          <li><a href="/ÜK/ük105/sakila-data.sql" target="_blank">Sakila-Datenbank</a> <small>SQL</small></li>
+          <li><a href="/ÜK/ük105/DB01.sql" target="_blank">DB01</a> <small>SQL</small></li>
+        </ul>
+      </article>
+      <article id="uk127">
+        <h3><span>127</span> Server betreiben</h3>
+        <ul>
+          <li><a href="/ÜK/ük127/Modul 127.pdf" target="_blank">Doku</a> <small>PDF</small></li>
+        </ul>
+      </article>
+      <article id="uk130">
+        <h3><span>130</span> Netzwerke ausmessen und prüfen</h3>
+        <ul>
+          <li><a href="/ÜK/ük130/Modul_130.pdf" target="_blank">Doku</a> <small>PDF</small></li>
+        </ul>
+      </article>
+      <article id="uk184">
+        <h3><span>184</span> Netzwerksicherheit implementieren</h3>
+        <ul>
+          <li><a href="/ÜK/ük184/Dokumentation Modul 184.pdf" target="_blank">Doku</a> <small>PDF</small></li>
+          <li><a href="/ÜK/ük184/Fragen.txt" target="_blank">Fragen</a> <small>TXT</small></li>
+          <li><a href="/ÜK/ük184/config-OPNsense.localdomain-20240112125335.xml" target="_blank">OPNsense-Konfiguration 12.01.2024</a> <small>XML</small></li>
+          <li><a href="/ÜK/ük184/config-OPNsense.localdomain-20240118142643.xml" target="_blank">OPNsense-Konfiguration 18.01.2024</a> <small>XML</small></li>
+        </ul>
+      </article>
+      <article id="uk305">
+        <h3><span>305</span> Betriebssysteme für den Multiuserbetrieb installieren und konfigurieren</h3>
+        <ul>
+          <li><a href="/ÜK/ük305/Lerndokumentation Modul 305.pdf" target="_blank">Lerndokumentation</a> <small>PDF</small></li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="abu">
+      <h2>ABU</h2>
+      <article>
+        <h3>Allgemeinbildender Unterricht</h3>
+        <ul>
+          <li><a href="/ABU/Interview Transkription.pdf" target="_blank">Interview Marco Nuzzi</a> <small>PDF</small></li>
+          <li><a href="/ABU/Steckbrief_Nuzzi.pdf" target="_blank">Steckbrief Marco Nuzzi</a> <small>PDF</small></li>
+          <li><a href="/ABU/Arctic Border Gertsch-Müller.pdf" target="_blank">Arctic Borders</a> <small>PDF</small></li>
+          <li><a href="/ABU/Erebos 2 Lernjournal.pdf" target="_blank">Lernjournal Erebos 2</a> <small>PDF</small></li>
+          <li><a href="/ABU/Presi_Heiraten.pptx" target="_blank">Lohnt sich Heiraten?</a> <small>PPTX</small></li>
+          <li><a href="/ABU/WBF_Presi.pptx" target="_blank">Präsentation WBF</a> <small>PPTX</small></li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="wirtschaft">
+      <h2>Wirtschaft</h2>
+      <article>
+        <h3>Wirtschaft</h3>
+        <ul>
+          <li><a href="/WIR/Wirtschaft_Zusammenfassung.pdf" target="_blank">Zusammenfassung Wirtschaft</a> <small>PDF</small></li>
+        </ul>
+      </article>
+    </section>
+  </main>
 
   <footer>
-    <p><p> <p>Copyright &copy; <script>document.write(new Date().getFullYear())</script> IT.Mazepin.ch</p></p></p>
+    <p>&copy; Noah Gertsch, IT.Mazepin.ch</p>
   </footer>
+
+  <script>
+    const q = document.getElementById('q');
+    const status = document.getElementById('status');
+    // Umlaute und Akzente ignorieren, damit "ük184" die ID "uk184" findet
+    const fold = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+
+    const items = [...document.querySelectorAll('main li')].map(li => {
+      const article = li.closest('article');
+      const area = li.closest('section').querySelector('h2').textContent;
+      const file = li.querySelector('a').getAttribute('href').split('/').pop();
+      return { li, text: fold([area, article.id, article.querySelector('h3').textContent, li.textContent, file].join(' ')) };
+    });
+
+    function filter() {
+      const words = fold(q.value).split(/\s+/).filter(Boolean);
+      let hits = 0;
+      for (const { li, text } of items) {
+        li.hidden = !words.every(w => text.includes(w));
+        if (!li.hidden) hits++;
+      }
+      for (const box of document.querySelectorAll('article, section'))
+        box.hidden = !box.querySelector('li:not([hidden])');
+      status.textContent = !words.length ? ''
+        : hits ? `${hits} ${hits === 1 ? 'Dokument' : 'Dokumente'} gefunden`
+        : `Nichts gefunden für «${q.value.trim()}».`;
+    }
+
+    document.querySelector('search').hidden = false;
+    q.addEventListener('input', filter);
+    // Browser stellen den Suchtext nach Zurück oder Neuladen wieder her
+    addEventListener('pageshow', filter);
+    // Sprunglinks sollen auch weggefilterte Bereiche erreichen
+    document.querySelector('nav').addEventListener('click', () => { q.value = ''; filter(); });
+  </script>
 </body>
 </html>
